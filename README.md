@@ -91,7 +91,7 @@ My goal is to start my career as a **Data Analyst / Data Scientist** and use dat
 
 I'm always interested in connecting with other developers, analysts, data scientists, and professionals in the tech community.
 
-**LinkedIn:** [Connect with me on LinkedIn](https://www.linkedin.com/in/md-rehan-224099366)
+**LinkedIn:** [Connect with me on LinkedIn](https://www.linkedin.com/in/md-rehan-224099366/)
 
 ---
 
